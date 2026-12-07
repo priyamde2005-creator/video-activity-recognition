@@ -1,3 +1,4 @@
+Live demo: https://huggingface.co/spaces/PriyamDe/video-activity-recognition
 ---
 title: Video Activity Recognition
 emoji: 🎬
